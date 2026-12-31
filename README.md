@@ -5,7 +5,7 @@
 <h1 align="center">Hi, I'm Shirajam Munir 👋</h1>
 
 <p align="center">
-  <b>Full-Stack MERN Developer</b> &nbsp;·&nbsp; 📍 Thakurgaon, Bangladesh &nbsp;·&nbsp; ✉️ <a href="mailto:mdmunir2026@gmail.com">mdmunir2026@gmail.com</a>
+  <b>Full-Stack MERN Developer</b> &nbsp;·&nbsp; 📍 Thakurgaon, Bangladesh &nbsp;·&nbsp; ✉️ <a href="mailto:mdmunir2026@gmail.com">mdmunir2026@gmail.com</a> &nbsp;·&nbsp; 📞 <a href="tel:+8801723812366">+8801723812366</a>
 </p>
 
 <p align="center">
@@ -19,18 +19,18 @@
 
 ## 👨‍💻 About Me
 
-I'm **Shirajam Munir**, a **Full-Stack MERN Developer** from **Thakurgaon, Bangladesh**, focused on building fast, accessible and scalable web applications — from the first sketch to the final deploy. I work across **React, Next.js and TypeScript** on the frontend and **Node.js, Express, MongoDB and PostgreSQL** on the backend, with a strong interest in clean architecture, type safety and reliable APIs.
+I'm **Shirajam Munir**, a **Full-Stack MERN Developer** from **Thakurgaon, Bangladesh**, focused on building fast, accessible and scalable web applications — from the first sketch to the final deploy. I work across **React, Next.js and TypeScript** on the frontend and **Node.js, Express, NestJS, MongoDB and PostgreSQL** on the backend, with a strong interest in clean architecture, type safety and reliable APIs.
 
 I began my career as a **Web Design & Development Intern at Sorobindu** and worked as a **freelance WordPress developer** before moving fully into the MERN stack. I'm currently **available for freelance work** and open to collaboration.
 
 ### 🔭 Current Activities
 
 - 🚀 Building **EventHive API** — an event booking REST API with TypeScript, Express 5 and PostgreSQL.
-- 🌱 Learning **advanced backend architecture** — authentication, testing and database design.
+- 🌱 Learning **advanced backend architecture with NestJS** — authentication, testing and database design.
 - 🧩 Practising data modelling with **PostgreSQL, Prisma and Drizzle ORM**.
 - 💻 Developing full-stack projects with **Next.js, TypeScript and Tailwind CSS**.
 - 🤝 Open to **freelance projects** and **open-source collaboration**.
-- 💬 Ask me about **React, Next.js, Node.js, Express, MongoDB or PostgreSQL**.
+- 💬 Ask me about **React, Next.js, Node.js, Express, NestJS, MongoDB or PostgreSQL**.
 
 ---
 
@@ -44,6 +44,10 @@ I began my career as a **Web Design & Development Intern at Sorobindu** and work
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/SASS-CC6699?style=for-the-badge&logo=sass&logoColor=white" alt="SASS" />
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
 </p>
 
 ### ⚙️ Backend
@@ -51,6 +55,10 @@ I began my career as a **Web Design & Development Intern at Sorobindu** and work
 <p align="center">
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+  <img src="https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white" alt="Zod" />
 </p>
 
 ### 🗄️ Database
@@ -60,6 +68,7 @@ I began my career as a **Web Design & Development Intern at Sorobindu** and work
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" />
   <img src="https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black" alt="Drizzle ORM" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
 </p>
 
 ### 🧰 Tools & Platforms
@@ -68,6 +77,18 @@ I began my career as a **Web Design & Development Intern at Sorobindu** and work
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge" alt="VS Code" />
+  <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress" />
+  <img src="https://img.shields.io/badge/Elementor-92003B?style=for-the-badge&logo=elementor&logoColor=white" alt="Elementor" />
+  <img src="https://img.shields.io/badge/cPanel-FF6C2C?style=for-the-badge&logo=cpanel&logoColor=white" alt="cPanel" />
+</p>
+
+### 🖌️ Design Tools
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Adobe_Photoshop-31A8FF?style=for-the-badge" alt="Adobe Photoshop" />
+  <img src="https://img.shields.io/badge/Adobe_Illustrator-FF9A00?style=for-the-badge" alt="Adobe Illustrator" />
 </p>
 
 ---
@@ -111,6 +132,7 @@ I began my career as a **Web Design & Development Intern at Sorobindu** and work
   <a href="https://github.com/muniralways"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://shirajam-munir.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="mailto:mdmunir2026@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="tel:+8801723812366"><img src="https://img.shields.io/badge/Phone-%2B8801723812366-0F766E?style=for-the-badge" alt="Phone" /></a>
 </p>
 
 <p align="center">
